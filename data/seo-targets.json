@@ -1,6 +1,6 @@
 {
   "build": "2026-08-08-authority-v1",
-  "generatedAt": "2026-11-30T02:42:32.000Z",
+  "generatedAt": "2026-11-30T22:31:03.000Z",
   "targets": [
     {
       "id": "amazon-prime-young-adults-20260801",
@@ -414,18 +414,18 @@
       ]
     },
     {
-      "id": "cj-magzter-gold-annual-50off-20260803",
-      "url": "https://dealdesk.fyi/deals/cj-magzter-gold-annual-50off/",
-      "title": "Magzter GOLD annual subscription deal: $74.99 | DealDesk",
+      "id": "cj-nordpass-premium-20260801",
+      "url": "https://dealdesk.fyi/deals/cj-nordpass-premium/",
+      "title": "NordPass Premium 2-year plan deal: $1.39/mo | DealDesk",
       "indexable": false,
-      "primaryQuery": "Magzter GOLD annual subscription deal",
+      "primaryQuery": "NordPass Premium 2-year plan deal",
       "secondaryQueries": [
-        "Magzter GOLD annual subscription price",
-        "Magzter GOLD annual subscription discount",
-        "Magzter deals"
+        "NordPass Premium 2-year plan price",
+        "NordPass Premium 2-year plan discount",
+        "NordPass deals"
       ],
       "score": 77,
-      "merchantPath": "/merchant/magzter/",
+      "merchantPath": "/merchant/nordpass/",
       "comparisonPath": "",
       "collectionPaths": []
     },
@@ -482,18 +482,18 @@
       ]
     },
     {
-      "id": "cj-nordpass-premium-20260801",
-      "url": "https://dealdesk.fyi/deals/cj-nordpass-premium/",
-      "title": "NordPass Premium 2-year plan deal: $1.39/mo | DealDesk",
+      "id": "amazon-kids-plus-trial-20260801",
+      "url": "https://dealdesk.fyi/deals/amazon-kids-plus-trial/",
+      "title": "Amazon Kids+ — 1-month free trial deal: $0 | DealDesk",
       "indexable": false,
-      "primaryQuery": "NordPass Premium 2-year plan deal",
+      "primaryQuery": "Amazon Kids+ — 1-month free trial deal",
       "secondaryQueries": [
-        "NordPass Premium 2-year plan price",
-        "NordPass Premium 2-year plan discount",
-        "NordPass deals"
+        "Amazon Kids+ — 1-month free trial price",
+        "Amazon Kids+ — 1-month free trial current offer",
+        "Amazon Kids+ deals"
       ],
-      "score": 77,
-      "merchantPath": "/merchant/nordpass/",
+      "score": 65,
+      "merchantPath": "/merchants/",
       "comparisonPath": "",
       "collectionPaths": []
     },
@@ -552,18 +552,18 @@
       ]
     },
     {
-      "id": "amazon-kids-plus-trial-20260801",
-      "url": "https://dealdesk.fyi/deals/amazon-kids-plus-trial/",
-      "title": "Amazon Kids+ — 1-month free trial deal: $0 | DealDesk",
+      "id": "amazon-B07MJL8NXR-20260801",
+      "url": "https://dealdesk.fyi/deals/amazon-b07mjl8nxr/",
+      "title": "Premier Protein chocolate shakes, 12-pack deal: $26.70 | DealDesk",
       "indexable": false,
-      "primaryQuery": "Amazon Kids+ — 1-month free trial deal",
+      "primaryQuery": "Premier Protein chocolate shakes, 12-pack deal",
       "secondaryQueries": [
-        "Amazon Kids+ — 1-month free trial price",
-        "Amazon Kids+ — 1-month free trial current offer",
-        "Amazon Kids+ deals"
+        "Premier Protein chocolate shakes, 12-pack price",
+        "Premier Protein chocolate shakes, 12-pack discount",
+        "Amazon Premier Protein chocolate shakes, 12-pack"
       ],
-      "score": 65,
-      "merchantPath": "/merchants/",
+      "score": 64,
+      "merchantPath": "/merchant/amazon/",
       "comparisonPath": "",
       "collectionPaths": []
     },
@@ -584,18 +584,18 @@
       "collectionPaths": []
     },
     {
-      "id": "amazon-B07MJL8NXR-20260801",
-      "url": "https://dealdesk.fyi/deals/amazon-b07mjl8nxr/",
-      "title": "Premier Protein chocolate shakes, 12-pack deal: $26.70 | DealDesk",
+      "id": "amazon-prime-video-channels-paid-20260731",
+      "url": "https://dealdesk.fyi/deals/amazon-prime-video-channels-paid/",
+      "title": "Prime Video Channels — trials and… deal: See terms | DealDesk",
       "indexable": false,
-      "primaryQuery": "Premier Protein chocolate shakes, 12-pack deal",
+      "primaryQuery": "Prime Video Channels — trials and subscriptions deal",
       "secondaryQueries": [
-        "Premier Protein chocolate shakes, 12-pack price",
-        "Premier Protein chocolate shakes, 12-pack discount",
-        "Amazon Premier Protein chocolate shakes, 12-pack"
+        "Prime Video Channels — trials and subscriptions price",
+        "Prime Video Channels — trials and subscriptions current offer",
+        "Prime Video Channels deals"
       ],
-      "score": 64,
-      "merchantPath": "/merchant/amazon/",
+      "score": 45,
+      "merchantPath": "/merchants/",
       "comparisonPath": "",
       "collectionPaths": []
     },
@@ -619,17 +619,17 @@
       ]
     },
     {
-      "id": "amazon-prime-video-channels-paid-20260731",
-      "url": "https://dealdesk.fyi/deals/amazon-prime-video-channels-paid/",
-      "title": "Prime Video Channels — trials and… deal: See terms | DealDesk",
+      "id": "amazon-prime-video-free-trial-20260731",
+      "url": "https://dealdesk.fyi/deals/amazon-prime-video-free-trial/",
+      "title": "Prime with Prime Video — 30-day free trial for… deal: $0 | DealDesk",
       "indexable": false,
-      "primaryQuery": "Prime Video Channels — trials and subscriptions deal",
+      "primaryQuery": "Prime with Prime Video — 30-day free trial for eligible customers deal",
       "secondaryQueries": [
-        "Prime Video Channels — trials and subscriptions price",
-        "Prime Video Channels — trials and subscriptions current offer",
-        "Prime Video Channels deals"
+        "Prime with Prime Video — 30-day free trial for eligible customers price",
+        "Prime with Prime Video — 30-day free trial for eligible customers current offer",
+        "Amazon Prime Video Prime with Prime Video — 30-day free trial for eligible customers"
       ],
-      "score": 45,
+      "score": 57,
       "merchantPath": "/merchants/",
       "comparisonPath": "",
       "collectionPaths": []
@@ -647,22 +647,6 @@
       ],
       "score": 90,
       "merchantPath": "/merchant/ebay/",
-      "comparisonPath": "",
-      "collectionPaths": []
-    },
-    {
-      "id": "amazon-prime-video-free-trial-20260731",
-      "url": "https://dealdesk.fyi/deals/amazon-prime-video-free-trial/",
-      "title": "Prime with Prime Video — 30-day free trial for… deal: $0 | DealDesk",
-      "indexable": false,
-      "primaryQuery": "Prime with Prime Video — 30-day free trial for eligible customers deal",
-      "secondaryQueries": [
-        "Prime with Prime Video — 30-day free trial for eligible customers price",
-        "Prime with Prime Video — 30-day free trial for eligible customers current offer",
-        "Amazon Prime Video Prime with Prime Video — 30-day free trial for eligible customers"
-      ],
-      "score": 57,
-      "merchantPath": "/merchants/",
       "comparisonPath": "",
       "collectionPaths": []
     },

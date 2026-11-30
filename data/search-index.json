@@ -1,11 +1,11 @@
 {
   "version": 2,
   "policy": "quality-diversity-v2",
-  "evaluatedAt": "2026-11-30T02:42:32.000Z",
+  "evaluatedAt": "2026-11-30T22:31:03.000Z",
   "catalogUpdatedAt": "2026-09-01T00:37:20.290Z",
-  "publicDeals": 1184,
+  "publicDeals": 1183,
   "indexableDeals": 0,
-  "browseOnlyDeals": 1184,
+  "browseOnlyDeals": 1183,
   "deals": [
     {
       "id": "amazon-prime-young-adults-20260801",
@@ -224,13 +224,13 @@
       "lastmod": "2026-09-01"
     },
     {
-      "id": "cj-magzter-gold-annual-50off-20260803",
-      "url": "/deals/cj-magzter-gold-annual-50off/",
+      "id": "cj-nordpass-premium-20260801",
+      "url": "/deals/cj-nordpass-premium/",
       "indexable": false,
       "reason": "verification-overdue",
-      "verifiedAt": "2026-08-04",
-      "recheckAfter": "2026-08-05T08:06:44.635Z",
-      "lastmod": "2026-08-04"
+      "verifiedAt": "2026-08-11",
+      "recheckAfter": "2026-08-18T09:29:02.000Z",
+      "lastmod": "2026-08-11"
     },
     {
       "id": "ebay-item-116396531355",
@@ -260,12 +260,12 @@
       "lastmod": "2026-09-01"
     },
     {
-      "id": "cj-nordpass-premium-20260801",
-      "url": "/deals/cj-nordpass-premium/",
+      "id": "amazon-kids-plus-trial-20260801",
+      "url": "/deals/amazon-kids-plus-trial/",
       "indexable": false,
       "reason": "verification-overdue",
       "verifiedAt": "2026-08-11",
-      "recheckAfter": "2026-08-18T09:29:02.000Z",
+      "recheckAfter": "2026-08-18T09:25:01.000Z",
       "lastmod": "2026-08-11"
     },
     {
@@ -296,12 +296,12 @@
       "lastmod": "2026-08-24"
     },
     {
-      "id": "amazon-kids-plus-trial-20260801",
-      "url": "/deals/amazon-kids-plus-trial/",
+      "id": "amazon-B07MJL8NXR-20260801",
+      "url": "/deals/amazon-b07mjl8nxr/",
       "indexable": false,
       "reason": "verification-overdue",
       "verifiedAt": "2026-08-11",
-      "recheckAfter": "2026-08-18T09:25:01.000Z",
+      "recheckAfter": "2026-08-14T09:24:41.000Z",
       "lastmod": "2026-08-11"
     },
     {
@@ -314,12 +314,12 @@
       "lastmod": "2026-08-29"
     },
     {
-      "id": "amazon-B07MJL8NXR-20260801",
-      "url": "/deals/amazon-b07mjl8nxr/",
+      "id": "amazon-prime-video-channels-paid-20260731",
+      "url": "/deals/amazon-prime-video-channels-paid/",
       "indexable": false,
       "reason": "verification-overdue",
       "verifiedAt": "2026-08-11",
-      "recheckAfter": "2026-08-14T09:24:41.000Z",
+      "recheckAfter": "2026-08-18T09:25:04.000Z",
       "lastmod": "2026-08-11"
     },
     {
@@ -332,12 +332,12 @@
       "lastmod": "2026-08-11"
     },
     {
-      "id": "amazon-prime-video-channels-paid-20260731",
-      "url": "/deals/amazon-prime-video-channels-paid/",
+      "id": "amazon-prime-video-free-trial-20260731",
+      "url": "/deals/amazon-prime-video-free-trial/",
       "indexable": false,
       "reason": "verification-overdue",
       "verifiedAt": "2026-08-11",
-      "recheckAfter": "2026-08-18T09:25:04.000Z",
+      "recheckAfter": "2026-08-18T09:25:03.000Z",
       "lastmod": "2026-08-11"
     },
     {
@@ -348,15 +348,6 @@
       "verifiedAt": "2026-09-01",
       "recheckAfter": "2026-09-02T00:37:20.290Z",
       "lastmod": "2026-09-01"
-    },
-    {
-      "id": "amazon-prime-video-free-trial-20260731",
-      "url": "/deals/amazon-prime-video-free-trial/",
-      "indexable": false,
-      "reason": "verification-overdue",
-      "verifiedAt": "2026-08-11",
-      "recheckAfter": "2026-08-18T09:25:03.000Z",
-      "lastmod": "2026-08-11"
     },
     {
       "id": "ebay-item-127199857496",
