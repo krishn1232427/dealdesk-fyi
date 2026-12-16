@@ -1,10 +1,10 @@
 {
   "status": "success",
-  "deployedCommit": "70eaeba031c86c0dd09f479aa903a2729e79ffa1",
+  "deployedCommit": "cabe4c8813ed12c9be7a3b7b96d5e626aaaec9d1",
   "pageUrl": "https://dealdesk.fyi/",
   "indexNowStatus": "success",
-  "runId": "49480627848",
+  "runId": "49717130767",
   "runAttempt": "1",
   "workflow": "Deploy DealDesk to GitHub Pages",
-  "recordedAt": "2026-12-15T06:36:42.043748+00:00"
+  "recordedAt": "2026-12-16T04:18:53.799132+00:00"
 }
